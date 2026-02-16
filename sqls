@@ -1,0 +1,3 @@
+select * FROM BILLS;0
+select * FROM Customer;0
+select * FROM Employee;0
